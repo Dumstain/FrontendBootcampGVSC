@@ -1,0 +1,73 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 900" width="100%" height="100%" preserveAspectRatio="none">
+  <defs>
+    <linearGradient id="grad1" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#e0f2fe;stop-opacity:1" />
+      <stop offset="50%" style="stop-color:#f0fdfa;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#dbeafe;stop-opacity:1" />
+    </linearGradient>
+    <linearGradient id="grad2" x1="0%" y1="0%" x2="80%" y2="100%">
+      <stop offset="0%" style="stop-color:#dbeafe;stop-opacity:0.6" />
+      <stop offset="100%" style="stop-color:#e0e7ff;stop-opacity:0.4" />
+    </linearGradient>
+    <linearGradient id="grad3" x1="100%" y1="0%" x2="0%" y2="80%">
+      <stop offset="0%" style="stop-color:#e0e7ff;stop-opacity:0.5" />
+      <stop offset="100%" style="stop-color:#e0f2fe;stop-opacity:0.3" />
+    </linearGradient>
+    <linearGradient id="grad4" x1="20%" y1="100%" x2="80%" y2="0%">
+      <stop offset="0%" style="stop-color:#f0fdfa;stop-opacity:0.7" />
+      <stop offset="100%" style="stop-color:#dbeafe;stop-opacity:0.2" />
+    </linearGradient>
+    <linearGradient id="grad5" x1="0%" y1="50%" x2="100%" y2="50%">
+      <stop offset="0%" style="stop-color:#e0f2fe;stop-opacity:0.4" />
+      <stop offset="40%" style="stop-color:#e0e7ff;stop-opacity:0.6" />
+      <stop offset="100%" style="stop-color:#f0fdfa;stop-opacity:0.3" />
+    </linearGradient>
+    <radialGradient id="glow1" cx="25%" cy="30%" r="40%">
+      <stop offset="0%" style="stop-color:#e0f2fe;stop-opacity:0.3" />
+      <stop offset="100%" style="stop-color:#e0f2fe;stop-opacity:0" />
+    </radialGradient>
+    <radialGradient id="glow2" cx="75%" cy="70%" r="35%">
+      <stop offset="0%" style="stop-color:#e0e7ff;stop-opacity:0.25" />
+      <stop offset="100%" style="stop-color:#e0e7ff;stop-opacity:0" />
+    </radialGradient>
+  </defs>
+
+  <!-- Base fill -->
+  <rect width="1440" height="900" fill="url(#grad1)" />
+
+  <!-- Soft radial glows for depth -->
+  <ellipse cx="360" cy="270" rx="580" ry="360" fill="url(#glow1)" />
+  <ellipse cx="1080" cy="630" rx="500" ry="320" fill="url(#glow2)" />
+
+  <!-- Wave layer 1 — deepest, bottom-heavy, very subtle -->
+  <path d="M0 720 C120 680, 280 750, 420 710 C560 670, 640 730, 800 700 C960 670, 1080 740, 1200 690 C1320 640, 1400 700, 1440 680 L1440 900 L0 900 Z"
+        fill="url(#grad2)" fill-opacity="0.18" />
+
+  <!-- Wave layer 2 — mid-low, asymmetric curves -->
+  <path d="M0 640 C180 590, 300 670, 480 620 C660 570, 720 650, 900 610 C1080 570, 1180 640, 1300 600 C1380 570, 1420 610, 1440 590 L1440 900 L0 900 Z"
+        fill="url(#grad3)" fill-opacity="0.15" />
+
+  <!-- Wave layer 3 — middle, flowing organic shape -->
+  <path d="M0 540 C160 500, 260 560, 400 520 C540 480, 680 550, 820 500 C960 450, 1060 530, 1180 480 C1300 430, 1380 500, 1440 470 L1440 900 L0 900 Z"
+        fill="url(#grad4)" fill-opacity="0.12" />
+
+  <!-- Wave layer 4 — upper-mid, very soft presence -->
+  <path d="M0 420 C200 380, 320 440, 500 390 C680 340, 780 420, 940 370 C1100 320, 1220 400, 1340 360 C1400 340, 1430 370, 1440 350 L1440 900 L0 900 Z"
+        fill="url(#grad5)" fill-opacity="0.08" />
+
+  <!-- Wave layer 5 — top accent, barely visible, adds atmosphere -->
+  <path d="M0 300 C140 270, 300 320, 460 280 C620 240, 740 310, 900 260 C1060 210, 1160 290, 1300 250 C1380 230, 1420 260, 1440 240 L1440 900 L0 900 Z"
+        fill="url(#grad2)" fill-opacity="0.05" />
+
+  <!-- Floating accent wave — top-left asymmetric wisp -->
+  <path d="M0 200 C100 180, 220 230, 360 190 C500 150, 580 210, 700 170 C820 130, 900 190, 1000 160 L1000 162 C900 192, 820 132, 700 172 C580 212, 500 152, 360 192 C220 232, 100 182, 0 202 Z"
+        fill="url(#grad3)" fill-opacity="0.07" />
+
+  <!-- Floating accent wave — right side asymmetric wisp -->
+  <path d="M800 120 C900 100, 1020 150, 1140 110 C1260 70, 1340 130, 1440 100 L1440 102 C1340 132, 1260 72, 1140 112 C1020 152, 900 102, 800 122 Z"
+        fill="url(#grad4)" fill-opacity="0.06" />
+
+  <!-- Subtle top atmospheric haze -->
+  <path d="M0 0 C200 40, 400 10, 600 50 C800 90, 1000 30, 1200 60 C1350 80, 1420 40, 1440 50 L1440 0 Z"
+        fill="url(#grad5)" fill-opacity="0.06" />
+</svg>
